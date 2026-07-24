@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<!--<div class="container center">
+<div class="filter-button-wrapper">
+<button class="button filter-button">Фильтрация</button> -->
+
+<form class="filtering-form" action="#" method="get">
+    <div class="filtering-form__content-wrapper">
+        <fieldset class="filtering-form__fieldset">
+            <legend class="filtering-form__legend">Сроки доставки</legend>
+              <div class="radioform">
+                 <div class="radio-date"><input class="radioform__input" type="radio" id="no-matter" name="delivery-time" value="no-matter" checked>
+   <label class="radioform__label"  for="no-matter">Неважно</label></div>
+   
+
+      <div class="radio-date"><input class="radioform__input" type="radio" id="today" name="delivery-time" value="today">
+   <label class="radioform__label" for="today">Сегодня</label></div>
+   
+
+      <div class="radio-date"><input class="radioform__input" type="radio" id="tommorow" name="delivery-time" value="tommorow">
+   <label class="radioform__label" for="tommorow">Завтра</label></div>
+   
+
+      <div class="radio-date-date"><input class="radioform__input" type="radio" id="3-days" name="delivery-time" value="3-days">
+  <label class="radioform__label" for="3-days"> До 3 дней</label></div>
+   
+
+     <div class="radio"> <input class="radioform__input" type="radio" id="7-days" name="delivery-time" value="7-days">
+    <label class="radioform__label" for="7-days">До 7 дней</label></div>
+            </div>
+        </fieldset>
+
+<fieldset class="filtering-form__fieldset">
+<legend class="filtering-form__legend">Цена</legend>
+<div class="range">
+    <label class="range__label" for="price-range">от 0 руб. до 100000 руб.</label>
+    <div class="range__slider">
+        <input class="range__input range__input--min"name="range1" type="range" min="1" max="100000" value="1">
+ <input class="range__input range__input--max"name="range1" type="range" min="1" max="100000" value="1">
+    </div>
+</div>
+</fieldset>
+
+<fieldset class="filtering-form__fieldset">
+    <legend class="filtering-form__legend">Цвет</legend>
+    <div class="color-options">
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-white">
+            <label class="checkbox__label checkbox__label--white" for="color-white"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-black">
+            <label class="checkbox__label checkbox__label--black" for="color-black"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-gray">
+            <label class="checkbox__label checkbox__label--gray" for="color-gray"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-red">
+            <label class="checkbox__label checkbox__label--red" for="color-red"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-orange">
+            <label class="checkbox__label checkbox__label--orange" for="color-orange"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-yellow">
+            <label class="checkbox__label checkbox__label--yellow" for="color-yellow"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-green">
+            <label class="checkbox__label checkbox__label--green" for="color-green"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-green2">
+            <label class="checkbox__label checkbox__label--green2" for="color-green2"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-blue">
+            <label class="checkbox__label checkbox__label--blue" for="color-blue"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-blue2">
+            <label class="checkbox__label checkbox__label--blue2" for="color-blue2"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-purple">
+            <label class="checkbox__label checkbox__label--purple" for="color-purple"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-purple2">
+            <label class="checkbox__label checkbox__label--purple2" for="color-purple2"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-pink">
+            <label class="checkbox__label checkbox__label--pink" for="color-pink"></label>
+        </div>
+        <div class="checkbox color-options__checkbox">
+            <input class="checkbox__input" type="checkbox" id="color-pink2">
+            <label class="checkbox__label checkbox__label--pink2" for="color-pink2"></label>
+        </div>
+    </div>
+</fieldset>
+
+<fieldset class="filtering-form__fieldset filteringform__fieldset--type">
+    <legend class="filtering-form__legend">Тип комнаты</legend>
+<div class="checkboxall">
+<div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="kitchen-dining" checked>
+        <label class="checkbox__label" for="kitchen-dining">Кухня и столовая</label>
+    </div>
+
+<div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="bathroom">
+        <label class="checkbox__label" for="bathroom">Ванная комната</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="kids-room">
+        <label class="checkbox__label" for="kids-room">Детская комната</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="office">
+        <label class="checkbox__label" for="office">Домашний офис</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="living-room">
+        <label class="checkbox__label" for="living-room">Гостинная</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="hallway">
+        <label class="checkbox__label" for="hallway">Прихожая</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="bedroom">
+        <label class="checkbox__label" for="bedroom">Спальня</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="wardrobe">
+        <label class="checkbox__label" for="wardrobe">Гардероб</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="vilage">
+        <label class="checkbox__label" for="vilage">Дача</label>
+    </div>
+
+    <div class="checkbox">
+        <input class="checkbox__input" type="checkbox" id="light">
+        <label class="checkbox__label" for="light">Свет</label>
+    </div>
+</div>
+    
+</fieldset>
+
+    </div>
+    <button type="submit" class="filtering-form__button button">Применить</button>
+</form>
+    
+
+
+ 

@@ -1,0 +1,376 @@
+@media(max-width:738px){
+    .center{
+        padding-left:16px;
+        padding-right:16px ;
+    }
+    .header-main{
+        padding-top:32px;
+        border:none;
+    }
+    .search{
+        display: none;
+    }
+    .header__nav{
+        display: none;
+    }
+    .catalog-nav{
+        display: none;
+    }
+    .bucket-nav{
+        display: none;
+    }
+
+    .header-main-logo{
+        width: 99px;
+    }
+    .menu-mobile{
+        display:flex;
+        align-items: center;
+        gap:32px;
+    }
+    .section-catalog{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .section-catalog__title-main{
+        font-size:48px;
+        line-height: 59px;
+        text-align: center;
+    }
+    .section-catalog__paragraph-main{
+        font-size: 16px;
+        line-height: 32px;
+      text-align: center;
+      width:343px;  
+    }
+    .section-catalog__link{
+        font-size: 14px;
+        line-height: 32px;
+        text-align: center;
+    }
+
+    .title-special-offer{
+        font-size:24px;
+        line-height: 29px;
+        margin-top: 32px;
+    margin-bottom: 32px;
+    }
+    .for{
+        grid-template-columns: repeat(4,1fr);
+        gap:16px;
+        &__item{
+            grid-column: 1/-1;
+            height: 375px;
+            font-size: 28px;
+            line-height: 34px;
+
+
+            &_big{
+                height: 244px;
+            }
+        }
+    }
+    .footer__box{
+        display: flex;
+        flex-wrap: wrap;
+        gap:34px;
+    }
+    .picture{
+        width: 342.93;
+    height: 226.21px;
+    }
+    .pictureIN{
+        width: 342.93;
+    height: 226.21px;
+    }
+    .section-offer__paragraph{
+        width: 342.93px;
+        font-family: "Montserrat";
+font-weight: 400;
+font-style: "Regular";
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+    }
+    .section-catproduct__paragraph{
+        width:342.93px;
+    }
+    .section-offer{
+        gap:32px;
+    }
+.title-catproduct-main-sell{
+    font-size: 24px;
+       margin-top: 36.38px;
+    margin-bottom: 32px;
+    line-height: 29px;
+    margin-left: 0px;
+}
+.section-catproduct{
+    gap: 32px;
+}
+.section-link{
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+ .footer{
+    margin:0;
+ }
+
+    .footer__prgph-plchldr{
+        text-align: center;
+    }
+    .footer__info{
+        display: flex;
+        gap: 129px;
+    }
+    .footer__paragraph{
+        margin-left: 57.88px;
+    }
+  
+  /* каталог */
+
+.header-logo{
+    width:99px;
+height: 22px;
+}
+.section-catalog__title{
+    font-size: 48px;
+    text-align: center;
+}
+.bucket{
+    margin-top: 92px;
+}
+.bucket__pic{
+    display:none;
+}
+.bucket__item{
+    width: 343px;
+    height: 161px;
+}
+.bucket__btn{
+    width:166px;
+    height: 37px;
+}
+.heading-bucket{
+    width: 343px;
+    height: 59px;
+    text-align: center;;
+}
+.header{
+    border:none;
+}
+  
+.catalog-nav2{
+    margin:0px;
+    margin-top: 39px;
+    margin-bottom: 22px;
+    height: 17px;
+}
+
+.nav-select{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 83px;
+}
+
+.select{
+    display: flex;
+flex-wrap: wrap;
+margin:0px;
+gap:10px;
+
+}
+.select-form{
+    height:41px;
+    width: 203px;
+}
+.filtering-form{
+    top: 168px;
+    left:0px;
+    width: 192.5px;
+    height: 910px;
+    top: calc(100% + 60px); /* изначально было 100% + 14px */
+    padding-left:48px;
+    padding-right:48px;
+    padding-top: 40px;
+    padding-bottom:40px;
+    align-content: flex-start;
+    flex-wrap: wrap;
+}
+.filtering-form__content-wrapper{
+    width: 190.5px;
+    height: 830px;
+    gap: 24px;
+}
+
+
+.section-offer__title-CHANDELIER{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-offer__title-SOFA{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%
+}
+.section-offer__title-DRESSER{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%
+}
+.section-offer__price{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-offer__price-sell{
+      font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.product__box-price{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.section-catproduct__title-BED{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-catproduct__title-ARMCHAIR-vilora{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-catproduct__title-TABLE-menu{
+        font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-catproduct__title-ARMCHAIR-askesta{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-catproduct__title-TABLE-norman{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.section-catproduct__title-SOFA{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+.section-catproduct__paragraph{
+    font-family: "Montserrat";
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.section-catproduct__price-sell{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.bucket__paragraph-tovar{
+    display:none;
+}
+
+.footer__link{
+    font-family: "Montserrat";
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.wrap{
+    display:flex;
+    flex-wrap:wrap-reverse;
+    gap:10px;
+}
+.shoper{
+position: absolute;
+    top: 10;
+    left: 274;
+    width: 20;
+    height: 18.1;
+}
+.like{
+  position: absolute;
+    top: 10;
+    left: 313;
+    width: 20;
+    height: 18.1;
+}
+
+
+.bucket__total{
+width: 283px;
+height: 29px;
+margin-left: 30px;
+}
+
+.bucket__btn2{
+width: 283px;
+
+}
+.mail{
+    margin-left:57.88px
+}
+    .btn-text{
+       margin-left:57.88px 
+    }
+}
+

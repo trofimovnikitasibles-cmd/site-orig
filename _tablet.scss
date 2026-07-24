@@ -1,0 +1,46 @@
+@media (max-width:1024px){
+    .center{
+        padding-left: calc(50% - 786px/2);
+        padding-right: calc(50% - 786px/2);
+    }
+}
+@media(max-width:833px){
+    .center{
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+}
+.for{
+    &__item{
+        height: 268px;
+    }
+}
+.section-offer{
+    flex-wrap: wrap;
+  column-gap: 28px;
+  row-gap: 39px;
+}
+@media (max-width: 835px){
+.section-catproduct{
+row-gap: 30px;
+column-gap: 28px;    
+}
+}
+
+@media (max-width: 835px) {  
+    /* Условие для экранов шириной 835px и меньше */
+  .logoblack {
+    display: none;
+  }
+}
+@media (max-width: 835px){
+.bucket{
+    display: flex;
+    flex-wrap: wrap;
+}
+}
+@media (max-width: 835px){
+.bucket__form{
+margin-top: 64px;
+}
+}

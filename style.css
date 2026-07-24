@@ -1,0 +1,3362 @@
+@charset "UTF-8";
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.hero-page-main {
+  background-image: url(./img/BACKGROUND.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  height: 735px;
+}
+
+.center {
+  padding-left: calc(50% - 600px);
+  padding-right: calc(50% - 600px);
+}
+
+.search::-moz-placeholder {
+  color: white;
+  padding: 32px;
+}
+
+.search::placeholder {
+  color: white;
+  padding: 32px;
+}
+
+.search {
+  box-sizing: border-box;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 20px;
+  width: 288px;
+  height: 41px;
+  background-color: transparent !important;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.header-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+.header-main-logo {
+  width: 198px;
+  height: 44px;
+}
+
+.header-main__nav {
+  font-size: 16px;
+  line-height: 20px;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.bucket-nav {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.bucket-nav:hover {
+  text-decoration: underline;
+}
+
+.catalog-nav {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.catalog-nav:hover {
+  text-decoration: underline;
+}
+
+.list {
+  list-style-type: none;
+  display: flex;
+  gap: 32px;
+}
+
+.menu-mobile {
+  display: none;
+}
+
+.for-box {
+  padding-top: px;
+}
+
+.for {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: repeat(12, 1fr);
+  margin-top: 32px;
+}
+
+.for__item {
+  height: 415px;
+  grid-column: span 4;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "SemiBold";
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 41px;
+  letter-spacing: 0%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.for__item_big {
+  grid-column: span 6;
+}
+
+.for__item_отдых {
+  background-image: url(./img/rest.jpg);
+}
+
+.for__item_работа {
+  background-image: url(./img/work.jpg);
+}
+
+.for__item_кухня {
+  background-image: url(./img/kitchen.jpg);
+}
+
+.for__item_детская {
+  background-image: url(./img/kidsroom.jpg);
+}
+
+.for__item_ванная {
+  background-image: url(./img/bathroom.jpg);
+}
+
+.section-catalog__paragraph-main {
+  font-size: 24px;
+  line-height: 32px;
+  margin-bottom: 16px;
+  font-family: "Montserrat";
+  width: 792px;
+  height: 29px;
+}
+
+.section-catalog__link {
+  color: #FFFFFF;
+  text-decoration: underline;
+  font-family: "Montserrat";
+}
+
+.section-catalog__link:hover {
+  width: 155px;
+  height: 20px;
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  color: #000000 !important;
+  text-decoration: none;
+}
+
+.title-special-offer {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 59px;
+  color: #000000;
+  margin-bottom: 32px;
+  margin-top: 64px;
+  font-family: "Montserrat";
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+}
+
+.product__box-price {
+  gap: 32px;
+  display: flex;
+}
+
+.section-offer {
+  display: flex;
+  align-content: center;
+  gap: 32px;
+}
+
+.section-offer__title-CHANDELIER {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+  width: 219px;
+  height: 31px;
+}
+
+.picture {
+  width: 379px;
+  height: 250px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.pictureIN {
+  width: 379px;
+  height: 250px;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.shoper {
+  position: absolute;
+  top: 10;
+  left: 300;
+  width: 20;
+  height: 18.1;
+}
+
+.like {
+  position: absolute;
+  top: 10;
+  left: 345;
+  width: 20;
+  height: 18.1;
+}
+
+/* ховер для шопера*/
+.shoper {
+  opacity: 0;
+  transition: opacity 0.3s;
+  visibility: hidden;
+}
+
+.pictureIN:hover .shoper {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ховер для лайка*/
+.like {
+  opacity: 0;
+  transition: opacity 0.3s;
+  visibility: hidden;
+}
+
+.pictureIN:hover .like {
+  opacity: 1;
+  visibility: visible;
+}
+
+.section-offer__title-SOFA {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-offer__title-DRESSER {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-offer__paragraph {
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+  width: 379px;
+}
+
+.section-offer__price-sell {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #050505;
+  font-family: "Montserrat";
+}
+
+.section-offer__price {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  text-decoration-line: line-through;
+  color: #888888;
+  font-family: "Montserrat";
+}
+
+.section-catproduct {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 48px;
+  -moz-column-gap: 31px;
+  column-gap: 31px;
+}
+
+.title-catproduct-main-sell {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 59px;
+  color: #000000;
+  margin-bottom: 32px;
+  font-family: "Montserrat";
+  margin-left: 4px;
+  margin-top: 64px;
+}
+
+.section-catproduct__title-BED {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-ARMCHAIR-vilora {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-TABLE-menu {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-ARMCHAIR-askesta {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-TABLE-norman {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-SOFA {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__paragraph {
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+  width: 379px;
+}
+
+.section-catproduct__price-sell {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #050505;
+  font-family: "Montserrat";
+}
+
+.section-link {
+  margin-top: 39px;
+}
+
+.footer__menu {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+}
+
+.logoblack {
+  text-decoration: none;
+}
+
+.p5 {
+  font-size: 14px;
+  line-height: 16px;
+  color: #000000;
+  font-family: "Montserrat";
+}
+
+.section-catalog-link {
+  color: #020202;
+  text-decoration: underline;
+  font-family: "Montserrat";
+  margin-top: 20px;
+  margin-bottom: 64px;
+}
+
+.section-catalog-link:hover {
+  color: rgb(136, 136, 136);
+  text-decoration: none;
+}
+
+.section-catalog__link-bottom:hover {
+  width: 155px;
+  height: 20px;
+  color: rgb(8, 8, 8);
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.mail {
+  background: #ffffff;
+  border: 1px solid #C4C4C4;
+  box-sizing: border-box;
+  border-radius: 16px;
+  font-weight: normal;
+  font-size: 15px;
+  line-height: 18px;
+  color: #C4C4C4;
+  font-family: "Montserrat";
+  width: 260px;
+  height: 40px;
+}
+
+.mail::-moz-placeholder {
+  padding: 17px;
+  width: 69px;
+  height: 15px;
+}
+
+.mail::placeholder {
+  padding: 17px;
+  width: 69px;
+  height: 15px;
+}
+
+button {
+  width: 82px;
+  height: 15px;
+}
+
+.btn-text {
+  background: rgba(222, 215, 215, 0.41);
+  border: 1px solid #FFFFFF;
+  box-sizing: border-box;
+  border-radius: 16px;
+  width: 260px;
+  height: 40px;
+  font-size: 12px;
+  line-height: 15px;
+  color: #000000;
+  margin-top: 8px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.btn-text:hover {
+  background-color: rgb(0, 0, 0);
+  color: #ffffff;
+}
+
+header {
+  height: 76px;
+}
+
+.footer__title {
+  margin-bottom: px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: px;
+  font-family: "Montserrat";
+}
+
+.footer__paragraph {
+  margin: 8px;
+  font-family: "Montserrat";
+  width: 251px;
+  height: 15px;
+  font-size: 12px;
+}
+
+.footer {
+  background-color: rgba(226, 225, 225, 0.499);
+  margin-top: 67px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer__link {
+  color: rgb(136, 136, 136);
+  text-align: left;
+  text-decoration-line: none;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.footer__link:hover {
+  text-decoration: underline;
+}
+
+.list__link {
+  color: rgb(136, 136, 136);
+  text-align: left;
+  text-decoration-line: none;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.footer {
+  padding-top: 32px;
+  padding-bottom: 40px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  align-items: flex-start;
+}
+
+.footer__box {
+  width: 792px;
+  justify-content: space-between;
+  display: flex;
+  gap: 129px;
+}
+
+.footer__info {
+  display: flex;
+  gap: 129px;
+}
+
+.list-link {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__prgph-plchldr {
+  width: 260px;
+  height: 111px;
+}
+
+.piclink {
+  display: flex;
+  gap: 20px;
+}
+
+.ppp {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-bucket {
+  height: 400px;
+  background-image: url(PictureBucket/bucket.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heading-bucket {
+  color: white;
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-style: "SemiBold";
+  font-size: 64px;
+  line-height: 70px;
+  letter-spacing: 0%;
+  margin-top: 124px;
+}
+
+.bucket {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 32px;
+  margin-top: 64px;
+}
+
+.bucket__name-box {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 14px;
+}
+
+.bucket__item {
+  border-top: 0.5px solid #CACDD8;
+  padding-top: 25px;
+  padding-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 786px;
+  height: 198px;
+}
+
+.bucket__info {
+  width: 276px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 50px;
+}
+
+.bucket__left {
+  display: flex;
+  gap: 32px;
+}
+
+.bucket__form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #F7F6F6;
+  border-radius: 20px;
+  height: 556px;
+  grid-column: span 4;
+  width: 379px;
+}
+
+.bucket__content {
+  grid-column: span 8;
+}
+
+.bucket__btn {
+  width: 200;
+  height: 37;
+  opacity: 1;
+  border-radius: 50px;
+  border-width: 1px;
+  gap: 7px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  background-color: transparent;
+}
+
+.bucket__btn:hover {
+  background-color: rgb(0, 0, 0);
+  color: #ffffff;
+}
+
+.bucket__pic {
+  width: 173;
+  height: 173;
+  left: 122px;
+}
+
+.bucket__opisanie {
+  width: 276;
+  height: 50;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgb(136, 136, 136);
+}
+
+.bucket__title {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+  margin-top: 42px;
+  margin-bottom: 40px;
+}
+
+.bucket__placeholder1 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  width: 319px;
+  margin-bottom: 40px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-width: 0.5px;
+  border-color: rgb(202, 205, 216);
+  color: black;
+}
+
+.bucket__placeholder2 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  width: 319px;
+  margin-bottom: 40px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-width: 0.5px;
+  border-color: rgb(202, 205, 216);
+}
+
+.bucket__placeholder3 {
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  width: 319px;
+  margin-bottom: 64px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-width: 0.5px;
+  border-color: rgb(202, 205, 216);
+}
+
+.bucket__total {
+  width: 319;
+  height: 29;
+  opacity: 1;
+  gap: 10px;
+  display: flex;
+  text-align: center;
+}
+
+.bucket__total-paragraph {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  width: 77px;
+}
+
+.bucket__total-paragraph2 {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  width: 160px;
+}
+
+.bucket__btn2 {
+  width: 319;
+  height: 40;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 1px;
+  gap: 10px;
+  padding: 10px;
+  margin-top: 18px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+@keyframes changeColor {
+  50% {
+    background-color: gray;
+  }
+}
+.bucket__btn2 {
+  animation: changeColor 4s 3 ease-in-out;
+}
+
+.bucket__input {
+  border-radius: 6px;
+  width: 71px;
+  height: 51px;
+  background-color: rgb(247, 246, 246);
+  text-align: center;
+  border: none;
+}
+
+.bucket__paragraph-tovar {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin-right: 27px;
+  margin-left: 8px;
+}
+
+.bucket__designation1 {
+  width: 143;
+  height: 29;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.bucket__designation2 {
+  width: 190px;
+  height: 29px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.bucket__isbrannie-udalit {
+  margin-right: 30px;
+  color: black;
+  width: 85px;
+  height: 29px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+}
+
+.bucket__isbrannie-udalit:hover {
+  text-decoration: none;
+  color: rgb(136, 136, 136);
+}
+
+.bucket__price {
+  width: 96px;
+  height: 20px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.hero-page {
+  background-image: url(PictureJPGcatalog/CatalogBack.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  height: 400px;
+}
+
+.center {
+  padding-left: calc(50% - 600px);
+  padding-right: calc(50% - 600px);
+}
+
+.search::-moz-placeholder {
+  color: white;
+  padding: 32px;
+}
+
+.search::placeholder {
+  color: white;
+  padding: 32px;
+}
+
+.search {
+  box-sizing: border-box;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 20px;
+  width: 288px;
+  height: 41px;
+  background-color: transparent !important;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+.header-logo {
+  width: 198px;
+  height: 44px;
+}
+
+.header-main__nav {
+  font-size: 16px;
+  line-height: 20px;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.bucket-nav {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.catalog-nav {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.list {
+  list-style-type: none;
+  display: flex;
+  gap: 32px;
+}
+
+.for-box {
+  padding-top: px;
+}
+
+.for {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: repeat(12, 1fr);
+  margin-top: 32px;
+}
+
+.for__item {
+  height: 415px;
+  grid-column: span 4;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "SemiBold";
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 41px;
+  letter-spacing: 0%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.for__item_big {
+  grid-column: span 6;
+}
+
+.for__item_big {
+  grid-column: span 6;
+}
+
+.for__item_отдых {
+  background-image: url(./img/rest.jpg);
+}
+
+.for__item_работа {
+  background-image: url(./img/work.jpg);
+}
+
+.for__item_кухня {
+  background-image: url(./img/kitchen.jpg);
+}
+
+.for__item_детская {
+  background-image: url(./img/kidsroom.jpg);
+}
+
+.for__item_ванная {
+  background-image: url(./img/bathroom.jpg);
+}
+
+.section-catalog {
+  height: 324px;
+}
+
+.section-catalog__title {
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 70px;
+  margin-top: 140px;
+  margin-bottom: 16px;
+  height: 140px;
+  width: 792px;
+  font-family: "Montserrat";
+}
+
+.section-catalog__title-main {
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 70px;
+  margin-top: 140px;
+  margin-bottom: 16px;
+  /*height: 140px;*/
+  max-width: 792px;
+  font-family: "Montserrat";
+}
+
+.section-catalog__paragraph-main {
+  font-size: 24px;
+  line-height: 32px;
+  margin-bottom: 16px;
+  font-family: "Montserrat";
+  width: 792px;
+  height: 29px;
+}
+
+.section-catalog__link {
+  color: #FFFFFF;
+  text-decoration: underline;
+  font-family: "Montserrat";
+}
+
+.section-catalog__link:hover {
+  width: 155px;
+  height: 20px;
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  color: #000000;
+}
+
+.title-special-offer {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 59px;
+  color: #000000;
+  margin-bottom: 32px;
+  margin-top: 64px;
+  font-family: "Montserrat";
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+}
+
+.product__box-price {
+  gap: 32px;
+  display: flex;
+}
+
+.section-offer {
+  gap: 32px;
+  display: flex;
+  align-content: center;
+}
+
+.section-offer__title-CHANDELIER {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+  width: 219px;
+  height: 31px;
+}
+
+.picture {
+  width: 379px;
+  height: 250px;
+  margin-bottom: 10px;
+}
+
+.section-offer__title-SOFA {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-offer__title-DRESSER {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-offer__paragraph {
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+  width: 379px;
+}
+
+.section-offer__price-sell {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #050505;
+  font-family: "Montserrat";
+}
+
+.section-offer__price {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  text-decoration-line: line-through;
+  color: #888888;
+  font-family: "Montserrat";
+}
+
+.section-catproduct {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 48px;
+  -moz-column-gap: 31px;
+  column-gap: 31px;
+}
+
+/*
+.title-catproduct-main {
+  display: flex;
+  justify-content: space-between;
+}*/
+/* РЕДАКТИРОВАТЬ*/
+.catalog-nav2 {
+  margin-bottom: 47px;
+  margin-top: 70px;
+}
+
+.nav-select {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list2 {
+  list-style-type: none;
+  display: flex;
+}
+
+.glavnaya {
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-right: 10px;
+  width: 66px;
+  height: 20px;
+  text-decoration: none;
+}
+
+.glavnaya:hover {
+  text-decoration: underline;
+  color: rgb(136, 136, 136);
+}
+
+.slash {
+  width: 6px;
+  height: 20px;
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 6px;
+  height: 20px;
+}
+
+.catalog2 {
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 10px;
+  width: 137px;
+  height: 20px;
+  text-decoration: none;
+}
+
+.catalog2:hover {
+  text-decoration: underline;
+  color: rgb(136, 136, 136) !important;
+}
+
+.select {
+  margin-top: 61px;
+  margin-bottom: 36px;
+  width: 419px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.select-css {
+  margin-bottom: 36px;
+  margin-right: 10px;
+  border: 1px solid rgb(196, 196, 196);
+  border-radius: 20px 11px;
+  width: 182px;
+  height: 40px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding: 10px 40px 10px 15px;
+  font-size: 16px;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007CB2%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-position: calc(100% - 20px);
+  background-size: 20px 11px;
+  background-repeat: no-repeat;
+  font-weight: 500;
+}
+
+.select-css:hover {
+  background-color: rgb(0, 0, 0);
+  color: #ffffff;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+}
+
+.select-css2 {
+  border: 1px solid rgb(196, 196, 196);
+  border-radius: 20px;
+  width: 227px;
+  height: 40px;
+  border: 1px solid rgb(196, 196, 196);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  padding: 10px 40px 10px 15px;
+  font-size: 16px;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007CB2%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-position: calc(100% - 20px);
+  background-size: 10px;
+  background-repeat: no-repeat;
+  font-weight: 500;
+}
+
+.select-css2:hover {
+  background-color: rgb(0, 0, 0);
+  color: #ffffff;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+}
+
+.section-catproduct__title-BED {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-ARMCHAIR-vilora {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-TABLE-menu {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-ARMCHAIR-askesta {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-TABLE-norman {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-SOFA {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__paragraph {
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+  width: 379px;
+}
+
+.section-catproduct__price-sell {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #050505;
+  font-family: "Montserrat";
+}
+
+.section-link {
+  margin-top: 32px;
+}
+
+.footer__menu {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+}
+
+.footer__link {
+  color: rgb(136, 136, 136);
+  text-align: left;
+  text-decoration-line: none;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.p5 {
+  font-size: 14px;
+  line-height: 16px;
+  color: #000000;
+  font-family: "Montserrat";
+}
+
+.section-catalog-link {
+  color: #020202;
+  text-decoration: underline;
+  font-family: "Montserrat";
+  margin-top: 20px;
+  margin-bottom: 64px;
+}
+
+.section-catalog__link-bottom:hover {
+  width: 155px;
+  height: 20px;
+  color: rgb(8, 8, 8);
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.mail {
+  background: #ffffff;
+  border: 1px solid #C4C4C4;
+  box-sizing: border-box;
+  border-radius: 16px;
+  font-weight: normal;
+  font-size: 15px;
+  line-height: 18px;
+  color: #C4C4C4;
+  font-family: "Montserrat";
+  width: 260px;
+  height: 40px;
+}
+
+.mail::-moz-placeholder {
+  padding: 17px;
+  width: 69px;
+  height: 15px;
+}
+
+.mail::placeholder {
+  padding: 17px;
+  width: 69px;
+  height: 15px;
+}
+
+button {
+  width: 82px;
+  height: 15px;
+}
+
+.btn-text {
+  background: rgba(222, 215, 215, 0.41);
+  border: 1px solid #FFFFFF;
+  box-sizing: border-box;
+  border-radius: 16px;
+  width: 260px;
+  height: 40px;
+  font-size: 12px;
+  line-height: 15px;
+  color: #000000;
+  margin-top: 8px;
+}
+
+header {
+  height: 76px;
+}
+
+.footer__title {
+  margin-bottom: px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: px;
+  font-family: "Montserrat";
+}
+
+.footer__paragraph {
+  margin: 8px;
+  font-family: "Montserrat";
+  width: 251px;
+  height: 15px;
+  font-size: 12px;
+}
+
+.footer {
+  background-color: rgb(247, 246, 246);
+  margin-top: 67px;
+}
+
+.footer__link {
+  color: rgb(136, 136, 136);
+  text-align: left;
+  text-decoration-line: none;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.footer__link-mobMail {
+  color: rgb(136, 136, 136);
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  width: 132px;
+  height: 17px;
+  text-decoration: none;
+}
+
+.footer__link-mobMail:hover {
+  text-decoration: underline;
+}
+
+.footer__picturelink:hover {
+  filter: brightness(0);
+}
+
+.footer {
+  padding-top: 32px;
+  padding-bottom: 40px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  align-items: flex-start;
+}
+
+.footer__box {
+  width: 792px;
+  justify-content: space-between;
+  display: flex;
+  gap: 129px;
+}
+
+.list-link {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.piclink {
+  display: flex;
+  gap: 20px;
+}
+
+.ppp {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: inherit;
+  white-space: nowrap;
+}
+
+.wrap {
+  display: flex;
+}
+
+.filtering-form__button:hover {
+  background-color: rgb(0, 0, 0);
+  color: #ffffff;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.hero-page {
+  background-image: url(./img/CatalogBack.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  height: 400px;
+}
+
+.center {
+  padding-left: calc(50% - 600px);
+  padding-right: calc(50% - 600px);
+}
+
+.search::-moz-placeholder {
+  color: white;
+  padding: 32px;
+}
+
+.search::placeholder {
+  color: white;
+  padding: 32px;
+}
+
+.search {
+  box-sizing: border-box;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 20px;
+  width: 288px;
+  height: 41px;
+  background-color: transparent !important;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.header-catalog {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+.header-logo {
+  width: 198px;
+  height: 44px;
+}
+
+.header__nav {
+  font-size: 16px;
+  line-height: 20px;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.bucket-nav {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.catalog-nav {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.list {
+  list-style-type: none;
+  display: flex;
+  gap: 32px;
+}
+
+.for-box {
+  padding-top: px;
+}
+
+.for {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: repeat(12, 1fr);
+  margin-top: 32px;
+}
+
+.for__item {
+  height: 415px;
+  grid-column: span 4;
+  color: rgb(255, 255, 255);
+  font-family: "Montserrat";
+  font-style: "SemiBold";
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 41px;
+  letter-spacing: 0%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.for__item_big {
+  grid-column: span 6;
+}
+
+.for__item_big {
+  grid-column: span 6;
+}
+
+.for__item_отдых {
+  background-image: url(./img/rest.jpg);
+}
+
+.for__item_работа {
+  background-image: url(./img/work.jpg);
+}
+
+.for__item_кухня {
+  background-image: url(./img/kitchen.jpg);
+}
+
+.for__item_детская {
+  background-image: url(./img/kidsroom.jpg);
+}
+
+.for__item_ванная {
+  background-image: url(./img/bathroom.jpg);
+}
+
+.section-catalog {
+  height: 324px;
+}
+
+.section-catalog__title {
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 70px;
+  margin-top: 127px;
+  margin-bottom: px;
+  height: 70px;
+  width: 270px;
+  font-family: "Montserrat";
+}
+
+.section-catalog__paragraph {
+  font-size: 24px;
+  line-height: 32px;
+  margin-bottom: 16px;
+  font-family: "Montserrat";
+  width: 792px;
+  height: 29px;
+}
+
+.section-catalog__link {
+  color: #FFFFFF;
+  text-decoration: underline;
+  font-family: "Montserrat";
+}
+
+.section-catalog__link:hover {
+  width: 155px;
+  height: 20px;
+  color: rgb(255, 255, 255);
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.title-special-offer {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 59px;
+  color: #000000;
+  margin-bottom: 32px;
+  margin-top: 64px;
+  font-family: "Montserrat";
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+}
+
+.product__box-price {
+  gap: 32px;
+  display: flex;
+}
+
+.section-offer {
+  gap: 32px;
+  display: flex;
+  align-content: center;
+}
+
+.section-offer__title-CHANDELIER {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+  width: 219px;
+  height: 31px;
+}
+
+.picture {
+  width: 379px;
+  height: 250px;
+  margin-bottom: 10px;
+}
+
+.section-offer__title-SOFA {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-offer__title-DRESSER {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-offer__paragraph {
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+  width: 379px;
+}
+
+.section-offer__price-sell {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #050505;
+  font-family: "Montserrat";
+}
+
+.section-offer__price {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  text-decoration-line: line-through;
+  color: #888888;
+  font-family: "Montserrat";
+}
+
+.section-catproduct {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 48px;
+  -moz-column-gap: 31px;
+       column-gap: 31px;
+}
+
+.title-catproduct {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 61px;
+}
+
+/* РЕДАКТИРОВАТЬ*/
+.catalog-nav2 {
+  margin-bottom: 47px;
+  margin-top: 70px;
+}
+
+.nav-select {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list2 {
+  list-style-type: none;
+  display: flex;
+}
+
+.glavnaya {
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-right: 10px;
+  width: 66px;
+  height: 20px;
+  text-decoration: none;
+}
+
+.slash {
+  width: 6px;
+  height: 20px;
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 10px;
+  margin-right: 10px;
+  width: 6px;
+  height: 20px;
+}
+
+.catalog2 {
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-left: 10px;
+  width: 137px;
+  height: 20px;
+  text-decoration: none;
+}
+
+.select {
+  margin-top: 61px;
+  margin-bottom: 36px;
+  width: 419px;
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.select-form {
+  position: relative;
+}
+
+.filtering-form {
+  position: absolute;
+  top: 50px;
+  right: 0;
+}
+
+.select-css {
+  margin-bottom: 36px;
+  margin-right: 10px;
+  border: 1px solid rgb(196, 196, 196);
+  border-radius: 20px;
+  width: 182px;
+  height: 40px;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  padding: 10px 40px 10px 15px;
+  font-size: 16px;
+  background-image: url(./img/Polygon\ 1.png);
+  background-position: calc(100% - 20px);
+  background-size: 20px 11px;
+  background-repeat: no-repeat;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.select-css2 {
+  border: 1px solid rgb(196, 196, 196);
+  border-radius: 20px;
+  width: 227px;
+  height: 40px;
+  border: 1px solid rgb(196, 196, 196);
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  padding: 10px 40px 10px 15px;
+  font-size: 16px;
+  background-image: url(./img/Polygon\ 1.png);
+  background-position: calc(100% - 20px);
+  background-size: 20px 11px;
+  background-repeat: no-repeat;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.title-catproduct-sell {
+  color: rgb(0, 0, 0);
+  font-family: "Montserrat";
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-top: 70px;
+  margin-bottom: 47px;
+  margin-left: 1px;
+}
+
+.section-catproduct__title-BED {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-ARMCHAIR-vilora {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-TABLE-menu {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-ARMCHAIR-askesta {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-TABLE-norman {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__title-SOFA {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 8px;
+  font-family: "Montserrat";
+}
+
+.section-catproduct__paragraph {
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+  width: 379px;
+}
+
+.section-catproduct__price-sell {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #050505;
+  font-family: "Montserrat";
+}
+
+.section-link {
+  margin-top: 32px;
+}
+
+.footer__menu {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: 12px;
+  font-family: "Montserrat";
+}
+
+.footer__link {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 17px;
+  color: #888888;
+  text-decoration: none;
+  text-decoration: underline;
+  font-family: "Montserrat";
+}
+
+.p5 {
+  font-size: 14px;
+  line-height: 16px;
+  color: #000000;
+  font-family: "Montserrat";
+}
+
+.section-catalog-link {
+  color: #020202;
+  text-decoration: underline;
+  font-family: "Montserrat";
+  margin-top: 20px;
+  margin-bottom: 64px;
+}
+
+.section-catalog__link-bottom:hover {
+  width: 155px;
+  height: 20px;
+  color: rgb(8, 8, 8);
+  font-style: "Regular";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+
+.mail {
+  background: #ffffff;
+  border: 1px solid #C4C4C4;
+  box-sizing: border-box;
+  border-radius: 16px;
+  font-weight: normal;
+  font-size: 15px;
+  line-height: 18px;
+  color: #C4C4C4;
+  font-family: "Montserrat";
+  width: 260px;
+  height: 40px;
+}
+
+.mail::-moz-placeholder {
+  padding: 17px;
+  width: 69px;
+  height: 15px;
+}
+
+.mail::placeholder {
+  padding: 17px;
+  width: 69px;
+  height: 15px;
+}
+
+button {
+  width: 82px;
+  height: 15px;
+}
+
+.btn-text {
+  background: rgba(222, 215, 215, 0.41);
+  border: 1px solid #FFFFFF;
+  box-sizing: border-box;
+  border-radius: 16px;
+  width: 260px;
+  height: 40px;
+  font-size: 12px;
+  line-height: 15px;
+  color: #000000;
+  margin-top: 8px;
+}
+
+header {
+  height: 76px;
+}
+
+.footer__title {
+  margin-bottom: px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 29px;
+  color: #000000;
+  margin-bottom: px;
+  font-family: "Montserrat";
+}
+
+.footer__paragraph {
+  margin: 8px;
+  font-family: "Montserrat";
+  width: 251px;
+  height: 15px;
+  font-size: 12px;
+}
+
+.footer {
+  background-color: rgba(226, 225, 225, 0.499);
+  margin-top: 67px;
+}
+
+.footer__link {
+  color: rgb(136, 136, 136);
+  text-align: left;
+  text-decoration-line: none;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration-line: none;
+}
+
+.footer {
+  padding-top: 32px;
+  padding-bottom: 40px;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  align-items: flex-start;
+}
+
+.footer__box {
+  width: 792px;
+  justify-content: space-between;
+  display: flex;
+  gap: 129px;
+}
+
+.list-link {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.piclink {
+  display: flex;
+  gap: 20px;
+}
+
+.ppp {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-bucket {
+  height: 400px;
+  background-image: url(./img/bucket.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heading-bucket {
+  color: white;
+  font-family: "Montserrat";
+  font-weight: 600;
+  font-style: "SemiBold";
+  font-size: 64px;
+  line-height: 70px;
+  letter-spacing: 0%;
+  margin-top: 124px;
+}
+
+.bucket {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 32px;
+  margin-top: 64px;
+}
+.bucket__name-box {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 14px;
+}
+.bucket__item {
+  border-top: 0.5px solid #CACDD8;
+  padding-top: 30px;
+  padding-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.bucket__info {
+  width: 276px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 50px;
+}
+.bucket__left {
+  display: flex;
+  gap: 32px;
+}
+.bucket__form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #F7F6F6;
+  border-radius: 20px;
+  height: 556px;
+  grid-column: span 4;
+  width: 379px;
+}
+.bucket__content {
+  grid-column: span 8;
+}
+.bucket__btn {
+  width: 200;
+  height: 37;
+  opacity: 1;
+  border-radius: 50px;
+  border-width: 1px;
+  gap: 7px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  background-color: transparent;
+}
+.bucket__pic {
+  width: 173;
+  height: 173;
+  left: 122px;
+}
+.bucket__opisanie {
+  width: 276;
+  height: 50;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgb(136, 136, 136);
+}
+.bucket__title {
+  font-family: "Montserrat";
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: center;
+  vertical-align: middle;
+  margin-top: 42px;
+  margin-bottom: 40px;
+}
+.bucket__placeholder1 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  width: 319px;
+  margin-bottom: 40px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-width: 0.5px;
+  border-color: rgb(202, 205, 216);
+  color: black;
+}
+.bucket__placeholder2 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  width: 319px;
+  margin-bottom: 40px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-width: 0.5px;
+  border-color: rgb(202, 205, 216);
+}
+.bucket__placeholder3 {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  width: 319px;
+  margin-bottom: 64px;
+  background-color: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  border-width: 0.5px;
+  border-color: rgb(202, 205, 216);
+}
+.bucket__total {
+  width: 319;
+  height: 29;
+  opacity: 1;
+  gap: 10px;
+  display: flex;
+  text-align: center;
+}
+.bucket__total-paragraph {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  width: 77px;
+}
+.bucket__total-paragraph2 {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  width: 160px;
+}
+.bucket__btn2 {
+  width: 319;
+  height: 40;
+  opacity: 1;
+  border-radius: 20px;
+  border-width: 1px;
+  gap: 10px;
+  padding: 10px;
+  margin-top: 18px;
+}
+.bucket__input {
+  border-radius: 6px;
+  width: 71px;
+  height: 51px;
+  background-color: rgb(247, 246, 246);
+  text-align: center;
+  border: none;
+}
+.bucket__paragraph-tovar {
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.bucket__designation1 {
+  width: 143;
+  height: 29;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.bucket__designation2 {
+  width: 190px;
+  height: 29px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.bucket__isbrannie-udalit {
+  margin-right: 30px;
+  color: black;
+  width: 85px;
+  height: 29px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+}
+.bucket__price {
+  width: 96px;
+  height: 20px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/*.container{
+  display:flex;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  justify-content: flex-end;
+}*/
+/*.filter-button{
+  font-weight:500px;
+  text-align: start;
+  max-width: 182px;
+  width: 100%;
+  border-color: #C4C4C4;
+  background-image: url(pictureFiltration/Polygon\ 1.png);
+background-repeat: no-repeat;
+background-position: right 20px center;
+} */
+.filtering-form {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 238.5;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  background-color: #fff;
+  box-shadow: 0px 4px 67px -12px rgba(0, 0, 0, 0.32);
+  padding: 40px;
+  z-index: 1;
+}
+
+@media (max-width: 835px) {
+  .filtering-form {
+    position: absolute;
+    top: calc(100% + 14px);
+    right: 1.5px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: #fff;
+    box-shadow: 0px 4px 67px -12px rgba(0, 0, 0, 0.32);
+    padding: 40px;
+    z-index: 1;
+  }
+}
+.filtering-form__fieldset {
+  border: none;
+}
+
+.filtering-form__content-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 65px;
+  height: 468px;
+  width: 445.5px;
+  border: none;
+  background-color: #fff;
+}
+
+.filter-button-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.filtering-form__fieldset-type {
+  padding-right: 40px;
+}
+
+.filtering-form__legend {
+  font-size: 16px;
+  font-weight: 500px;
+  margin-bottom: 16px;
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin-top: 32px;
+}
+
+.filtering-form__button {
+  align-self: flex-end;
+  max-width: 190px;
+  width: 100%;
+  height: 40;
+  background-color: #fff;
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-direction: column;
+  width: 136px;
+  height: 177px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.form__input {
+  display: none;
+}
+
+.form__label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  padding-left: 30px;
+  font-size: 14px;
+  width: 102px;
+  height: 17px;
+}
+
+.form__label::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border: 1px solid #888888;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  background-color: #fff;
+}
+
+.form__input:checked + .form__label::before {
+  border-color: #000;
+  background-image: url(./img/Vector\ 1.png);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.range {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  position: absolute;
+  width: 190.5px;
+  height: 73px;
+}
+
+.range__input {
+  width: 190px;
+  height: 10px;
+  overflow: hidden;
+  outline: none;
+}
+
+.range__input,
+.range__input::-webkit-slider-runnable-track,
+.range__input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  background: none;
+}
+
+.range__input::-webkit-slider-runnable-track {
+  width: 200px;
+  height: 1px;
+  background: #000;
+}
+
+.range__input:nth-child(2)::-webkit-slider-runnable-track {
+  background: none;
+}
+
+.range__input::-webkit-slider-thumb {
+  position: relative;
+  height: 10px;
+  width: 8px;
+  margin-top: -5px;
+  background: #000;
+  border: 1px solid #000;
+  border-radius: 25px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.range__input:nth-child(2)::-webkit-slider-thumb {
+  position: relative;
+  height: 10px;
+  width: 8px;
+  margin-top: -5px;
+  background: #000;
+  border: 1px solid #000;
+  border-radius: 25px;
+  cursor: pointer;
+  z-index: 1;
+  margin-left: 182px;
+}
+
+.range__input::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+
+.range__input:nth-child(1)::-webkit-slider-thumb {
+  z-index: 2;
+}
+
+.range__slider {
+  font-family: sans-serif;
+  font-size: 14px;
+  position: relative;
+  height: 20px;
+  width: 210px;
+  display: inline-block;
+  margin-top: -5px;
+  width: 190.5px;
+  height: 8px;
+}
+
+.range__slider input {
+  position: absolute;
+}
+
+.color-options {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 190px;
+  gap: 14px;
+}
+
+.color-options__checkbox {
+  width: 15px;
+  height: 15px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.checkboxall {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.checkbox__input {
+  display: none;
+}
+
+.checkbox__label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  padding-left: 30px;
+  font-size: 14px;
+  height: 17px;
+  width: 154px;
+}
+
+.checkbox__label::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 1px solid #888888;
+  position: absolute;
+  left: 0;
+  background-color: #fff;
+}
+
+.checkbox__input:checked + .checkbox__label::before {
+  background-image: url(./img/Vector\ 1.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  border-color: #000;
+}
+
+.checkbox__label--white::before {
+  background-color: #fff;
+  border-color: #808080;
+}
+
+.checkbox__label--black::before {
+  background-color: #000;
+  border-color: #808080;
+}
+
+.checkbox__label--gray::before {
+  background-color: rgb(115, 115, 115);
+  border-color: #808080;
+}
+
+.checkbox__label--red::before {
+  background-color: rgb(255, 0, 0);
+  border-color: #808080;
+}
+
+.checkbox__label--orange::before {
+  background-color: rgb(255, 122, 65);
+  border-color: #808080;
+}
+
+.checkbox__label--yellow::before {
+  background-color: rgb(242, 203, 1);
+  border-color: #808080;
+}
+
+.checkbox__label--green::before {
+  background-color: rgb(0, 191, 42);
+  border-color: #808080;
+}
+
+.checkbox__label--green2::before {
+  background-color: rgb(28, 204, 151);
+  border-color: #808080;
+}
+
+.checkbox__label--blue::before {
+  background-color: rgb(0, 159, 227);
+  border-color: #808080;
+}
+
+.checkbox__label--blue2::before {
+  background-color: rgb(0, 10, 248);
+  border-color: #808080;
+}
+
+.checkbox__label--purple::before {
+  background-color: rgb(103, 16, 214);
+  border-color: #808080;
+}
+
+.checkbox__label--purple2::before {
+  background-color: rgb(157, 13, 181);
+  border-color: #808080;
+}
+
+.checkbox__label--pink::before {
+  background-color: rgb(216, 154, 255);
+  border-color: #808080;
+}
+
+.checkbox__label--pink2::before {
+  background-color: rgb(255, 101, 166);
+  border-color: #808080;
+}
+
+.checkbox__input:checked + .checkbox__label--black::before,
+.checkbox__input:checked + .checkbox__label--purple::before,
+.checkbox__input:checked + .checkbox__label--blue2::before {
+  background-image: url(./img/white-vector.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 10px;
+}
+
+.filtering-form__button {
+  width: 190px;
+  height: 40px;
+  opacity: 1;
+  border-width: 1px;
+  border-radius: 20px;
+  font-family: "Montserrat";
+  font-weight: 400;
+  font-style: "Regular";
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+}
+
+@media (max-width: 1024px) {
+  .center {
+    padding-left: calc(50% - 393px);
+    padding-right: calc(50% - 393px);
+  }
+}
+@media (max-width: 833px) {
+  .center {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+.for__item {
+  height: 268px;
+}
+
+.section-offer {
+  flex-wrap: wrap;
+  -moz-column-gap: 28px;
+       column-gap: 28px;
+  row-gap: 39px;
+}
+
+@media (max-width: 835px) {
+  .section-catproduct {
+    row-gap: 30px;
+    -moz-column-gap: 28px;
+         column-gap: 28px;
+  }
+}
+@media (max-width: 835px) {
+  /* Условие для экранов шириной 835px и меньше */
+  .logoblack {
+    display: none;
+  }
+}
+@media (max-width: 835px) {
+  .bucket {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 835px) {
+  .bucket__form {
+    margin-top: 64px;
+  }
+}
+@media (max-width: 738px) {
+  .center {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .header-main {
+    padding-top: 32px;
+    border: none;
+  }
+  .search {
+    display: none;
+  }
+  .header__nav {
+    display: none;
+  }
+  .catalog-nav {
+    display: none;
+  }
+  .bucket-nav {
+    display: none;
+  }
+  .header-main-logo {
+    width: 99px;
+  }
+  .menu-mobile {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .section-catalog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .section-catalog__title-main {
+    font-size: 48px;
+    line-height: 59px;
+    text-align: center;
+  }
+  .section-catalog__paragraph-main {
+    font-size: 16px;
+    line-height: 32px;
+    text-align: center;
+    width: 343px;
+  }
+  .section-catalog__link {
+    font-size: 14px;
+    line-height: 32px;
+    text-align: center;
+  }
+  .title-special-offer {
+    font-size: 24px;
+    line-height: 29px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+  .for {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  .for__item {
+    grid-column: 1/-1;
+    height: 375px;
+    font-size: 28px;
+    line-height: 34px;
+  }
+  .for__item_big {
+    height: 244px;
+  }
+  .footer__box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 34px;
+  }
+  .picture {
+    width: 342.93;
+    height: 226.21px;
+  }
+  .pictureIN {
+    width: 342.93;
+    height: 226.21px;
+  }
+  .section-offer__paragraph {
+    width: 342.93px;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-style: "Regular";
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__paragraph {
+    width: 342.93px;
+  }
+  .section-offer {
+    gap: 32px;
+  }
+  .title-catproduct-main-sell {
+    font-size: 24px;
+    margin-top: 36.38px;
+    margin-bottom: 32px;
+    line-height: 29px;
+    margin-left: 0px;
+  }
+  .section-catproduct {
+    gap: 32px;
+  }
+  .section-link {
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+  .footer {
+    margin: 0;
+  }
+  .footer__prgph-plchldr {
+    text-align: center;
+  }
+  .footer__info {
+    display: flex;
+    gap: 129px;
+  }
+  .footer__paragraph {
+    margin-left: 57.88px;
+  }
+  /* каталог */
+  .header-logo {
+    width: 99px;
+    height: 22px;
+  }
+  .section-catalog__title {
+    font-size: 48px;
+    text-align: center;
+  }
+  .bucket {
+    margin-top: 92px;
+  }
+  .bucket__pic {
+    display: none;
+  }
+  .bucket__item {
+    width: 343px;
+    height: 161px;
+  }
+  .bucket__btn {
+    width: 166px;
+    height: 37px;
+  }
+  .heading-bucket {
+    width: 343px;
+    height: 59px;
+    text-align: center;
+  }
+  .header {
+    border: none;
+  }
+  .catalog-nav2 {
+    margin: 0px;
+    margin-top: 39px;
+    margin-bottom: 22px;
+    height: 17px;
+  }
+  .nav-select {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 83px;
+  }
+  .select {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+    gap: 10px;
+  }
+  .select-form {
+    height: 41px;
+    width: 203px;
+  }
+  .filtering-form {
+    top: 168px;
+    left: 0px;
+    width: 192.5px;
+    height: 910px;
+    top: calc(100% + 60px); /* изначально было 100% + 14px */
+    padding-left: 48px;
+    padding-right: 48px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    align-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .filtering-form__content-wrapper {
+    width: 190.5px;
+    height: 830px;
+    gap: 24px;
+  }
+  .section-offer__title-CHANDELIER {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-offer__title-SOFA {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-offer__title-DRESSER {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-offer__price {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-offer__price-sell {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .product__box-price {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__title-BED {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__title-ARMCHAIR-vilora {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__title-TABLE-menu {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__title-ARMCHAIR-askesta {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__title-TABLE-norman {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__title-SOFA {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__paragraph {
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .section-catproduct__price-sell {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .bucket__paragraph-tovar {
+    display: none;
+  }
+  .footer__link {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .wrap {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    gap: 10px;
+  }
+  .shoper {
+    position: absolute;
+    top: 10;
+    left: 274;
+    width: 20;
+    height: 18.1;
+  }
+  .like {
+    position: absolute;
+    top: 10;
+    left: 313;
+    width: 20;
+    height: 18.1;
+  }
+  .bucket__total {
+    width: 283px;
+    height: 29px;
+    margin-left: 30px;
+  }
+  .bucket__btn2 {
+    width: 283px;
+  }
+  .mail {
+    margin-left: 57.88px;
+  }
+  .btn-text {
+    margin-left: 57.88px;
+  }
+}/*# sourceMappingURL=style.css.map */
